@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,react,nextjs,flutter,dart,ts,js,nodejs,py,tailwind,wordpress,cloudflare,cpp,git,discordjs&perline=8&theme=dark" alt="Laravel, PHP, React, Next.js, Flutter, Dart, TypeScript, JavaScript, Node.js, Python, Tailwind CSS, WordPress, Cloudflare, C++, Git, Discord.js">
+  <img src="https://skillicons.dev/icons?i=laravel,react,nextjs,flutter,php,js,ts,py,cpp,cs,ruby,rust,html,css&perline=7&theme=dark" alt="Laravel, React, Next.js, Flutter, PHP, JavaScript, TypeScript, Python, C++, C#, Ruby, Rust, HTML, CSS">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/focus.svg" width="100%" alt="Focus: web platforms, mobile, automation, integrations">
+  <img src="assets/focus.svg" width="100%" alt="Focus: web platforms, mobile, automation, security">
 </p>
 
 <p align="center">
@@ -31,19 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/activity-title.svg" width="100%" alt="Activity">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=n3k4a-Edu&hide_border=true&background=0B0B0D&ring=C9A961&fire=F3E0AE&currStreakNum=ECE7DC&sideNums=ECE7DC&currStreakLabel=C9A961&sideLabels=8F8878&dates=8F8878&stroke=2A2620" width="62%" alt="Contribution streak">
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="">
-</p>
-
-<p align="center">
-  <img src="assets/collab.svg" width="100%" alt="Open to: Laravel platforms, workflow automation, Flutter apps, Discord tooling, open-source contributions">
+  <a href="https://linktr.ee/n3k4a"><img src="assets/collab.svg" width="100%" alt="Open to: full-stack web apps, AI automation, Flutter apps, open-source collaboration"></a>
 </p>
 
 <p align="center">
