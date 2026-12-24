@@ -39,10 +39,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=n3k4a-Edu&bg_color=0b0b0d&color=c9a961&line=c9a961&point=f3e0ae&area=true&area_color=c9a961&hide_border=true&hide_title=true" width="100%" alt="Contribution graph">
-</p>
-
-<p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
 </p>
 
