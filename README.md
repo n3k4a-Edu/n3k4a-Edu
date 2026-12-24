@@ -23,11 +23,27 @@
 </p>
 
 <p align="center">
+  <img src="assets/t-exp.svg" width="100%" alt="Experience">
+</p>
+
+<p align="center">
+  <img src="assets/experience.svg" width="100%" alt="2026 Full Stack Developer and AI Automation at Tasweqa Agency. 2024-2025 Web Developer at Free Media Agency. 2022-2023 IT Manager at Emak / Brevan Real Estate Developments.">
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="">
+</p>
+
+<p align="center">
   <img src="assets/t-stack.svg" width="100%" alt="Tech stack">
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,react,nextjs,flutter,php,js,ts,py,cpp,cs,ruby,rust,html,css&perline=7&theme=dark" alt="Laravel, React, Next.js, Flutter, PHP, JavaScript, TypeScript, Python, C++, C#, Ruby, Rust, HTML, CSS">
+  <img src="https://skillicons.dev/icons?i=laravel,php,react,nextjs,flutter,dart,js,ts,py,java,cpp,cs,ruby,rust,nodejs,tailwind,html,css&perline=9&theme=dark" alt="Laravel, PHP, React, Next.js, Flutter, Dart, JavaScript, TypeScript, Python, Java, C++, C#, Ruby, Rust, Node.js, Tailwind CSS, HTML, CSS">
+</p>
+
+<p align="center">
+  <img src="assets/arsenal.svg" width="100%" alt="Languages, frontend, backend, mobile, automation and AI tools, infrastructure and security, management">
 </p>
 
 <p align="center">
@@ -40,6 +56,18 @@
 
 <p align="center">
   <img src="assets/focus.svg" width="100%" alt="Web platforms, mobile apps, AI automation, security">
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="">
+</p>
+
+<p align="center">
+  <img src="assets/t-cert.svg" width="100%" alt="Certifications">
+</p>
+
+<p align="center">
+  <img src="assets/certs.svg" width="100%" alt="ICDL, Networks (CCNA / CCNP), English Language, Soft Skills, HR, Sales">
 </p>
 
 <p align="center">
